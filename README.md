@@ -355,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Shivam-1502/LeetCode/tree/master/0070-climbing-stairs) |
 | [0227-basic-calculator-ii](https://github.com/Shivam-1502/LeetCode/tree/master/0227-basic-calculator-ii) |
+| [0319-bulb-switcher](https://github.com/Shivam-1502/LeetCode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Shivam-1502/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Shivam-1502/LeetCode/tree/master/0342-power-of-four) |
 | [0486-predict-the-winner](https://github.com/Shivam-1502/LeetCode/tree/master/0486-predict-the-winner) |
@@ -402,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Shivam-1502/LeetCode/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Shivam-1502/LeetCode/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
